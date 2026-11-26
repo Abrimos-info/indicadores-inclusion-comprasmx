@@ -1,0 +1,23 @@
+id_tipo,nivel_osse,rubro,descripcion
+1,primero,producción y consumo,Ejidos
+2,primero,producción y consumo,Comunidades
+3,primero,producción y consumo,Sociedades Cooperativas de productores de bienes y/o servicios
+4,primero,producción y consumo,Sociedades Cooperativas de consumidores de bienes y/o servicios
+5,primero,producción y consumo,Sociedades de Solidaridad Social
+6,primero,producción y consumo,Sociedades Mutualistas
+7,primero,producción y consumo,"Sociedades Mercantiles que cuenten con participación de organismos del sector social de la economía señalados en este Catálogo, con al menos 51% del capital social"
+8,primero,producción y consumo,Sociedades de Producción Rural integradas por ejidatarios y/o comuneros
+9,primero,producción y consumo,"Sociedades Irregulares, que cumplan con lo dispuesto en el presente catálogo"
+10,primero,servicios financieros,Sociedades Cooperativas de ahorro y préstamo
+11,primero,servicios financieros,Cajas de ahorro de trabajadores
+12,primero,servicios financieros,Sociedades Mutualistas de Seguros
+13,primero,servicios financieros,Fondos de Aseguramiento Agropecuario y Rural
+14,primero,servicios financieros,"Sociedades Financieras Comunitarias integradas por ejidatarios, y/o comuneros u otro organismo del sector social de la economía señalado en este Catálogo"
+15,primero,servicios financieros,"Sociedades Financieras de Objeto Múltiple No Reguladas, integradas por ejidatarios, y/o comuneros u otro organismo del sector social de la economía señalado en este Catálogo"
+16,primero,servicios financieros,"Uniones de Crédito integradas por ejidatarios, y/o comuneros u otro organismo del sector social de la economía señalado en este Catálogo"
+17,segundo,NA,Uniones de Ejidos
+18,segundo,NA,Uniones de Comunidades
+19,segundo,NA,"Organismos Cooperativos (Uniones, Federaciones de Sociedades Cooperativas de productores de bienes y/o servicios; de consumidores de bienes y/o servicios; de ahorro y préstamo)"
+20,segundo,NA,"Asociaciones Rurales de Interés Colectivo integradas por ejidos, comunidades, uniones de ejidos o comunidades, sociedades de producción rural integradas por ejidatarios y/o comuneros o uniones de sociedades de producción rural integradas por ejidatarios y/o comuneros"
+21,segundo,NA,Uniones de Sociedades de Producción Rural que estén integradas por ejidatarios y/o comuneros
+22,segundo,NA,Organismos Integradores de Fondos de Aseguramiento Agropecuario y Rural

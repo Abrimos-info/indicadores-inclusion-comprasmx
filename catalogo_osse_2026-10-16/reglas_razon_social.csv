@@ -1,0 +1,23 @@
+regla,id_tipo,figura,confianza,condicion_integrantes,patron
+organismo_integrador_fondos,22,Organismo integrador de fondos de aseguramiento,alta,FALSE,ORGANISMO INTEGRADOR (ESTATAL |NACIONAL )?DE FONDOS? 
+fondo_aseguramiento,13,Fondo de aseguramiento agropecuario y rural,alta,FALSE,\bFONDOO? (NACIONAL |REGIONAL )?DE ASEGURAMIENTO\b
+mutualista_seguros,12,Sociedad mutualista de seguros,alta,FALSE,MUTUALISTA DE SEGUROS
+socap_sufijo,10,SOCAP (sufijo S.C. de A.P. o denominación),alta,FALSE,\bS ?C ?DE A( Y)? ?P\b|\bSCAP\b|COO?PERATIVA DE AHORRO Y PRESTAMO
+caja_popular_solidaria,10,"SOCAP (Caja Popular o Caja Solidaria, sin sufijo)",media,FALSE,\bCAJA (POPULAR|SOLIDARIA)\b
+organismo_cooperativo,19,"Unión, federación o confederación de cooperativas",alta,FALSE,\b(FEDERACION|CONFEDERACION|UNION) (NACIONAL |REGIONAL |ESTATAL )?DE (SOCIEDADES )?COOPERATIVAS\b
+cooperativa_productores,3,Cooperativa de productores,alta,FALSE,COO?PERATIVA DE (PRODUCCION|PRODUCTORES|PRODUCTOS)\b|\bS ?C DE P DE R ?[LS]\b|\bS ?C ?P DE (B|S|P)\b
+cooperativa_consumidores,4,Cooperativa de consumidores,alta,FALSE,COO?PERATIVA DE (CONSUMO|CONSUMIDORES)\b
+cooperativa_clase_no_determinada,NA,"Sociedad cooperativa, clase no determinada",alta,FALSE,SOCIEDAD COO?PERATIVA|\bCOO?PERATIVA\b|\bCOOP\b|\bS ?C ?DE R ?[LS]\b|\bS ?C ?L\b
+cooperativa_sc_de_cv,NA,"Sociedad cooperativa, clase no determinada (sufijo S.C. de C.V.)",media,FALSE,\bS ?C DE C ?V\b
+union_credito,16,Unión de crédito,alta,TRUE,\bUNION (REGIONAL |NACIONAL |AGRICOLA |GANADERA |AGROPECUARIA |INDUSTRIAL )?DE CREDITO\b
+sofinco,14,Sociedad financiera comunitaria,alta,TRUE,SOCIEDAD FINANCIERA COMUNITARIA|\bSOFINCO\b
+sofom_enr,15,SOFOM no regulada,alta,TRUE,\bS ?O ?F ?O ?M ?E ?N ?R\b|OBJETO MULTIPLE.*(\bE ?N ?R\b|ENTIDAD NO REGULADA)
+mutualista,6,Sociedad mutualista,media,FALSE,\bMUTUALISTA\b|\bMUTUALIDAD\b
+union_spr,21,Unión de sociedades de producción rural,alta,TRUE,\bUNION DE (SOCIEDADES DE PRODUCCION RURAL|S ?P ?R)\b
+aric,20,Asociación rural de interés colectivo,alta,FALSE,ASOCIACION RURAL DE INTERES COLECTIVO|\bA ?R ?I ?C\b
+union_ejidos,17,Unión de ejidos,alta,FALSE,\bUNION DE EJIDOS\b
+union_comunidades,18,Unión de comunidades,alta,FALSE,\bUNION DE COMUNIDADES\b
+spr,8,Sociedad de producción rural,alta,TRUE,SOCIEDAD DE PRODUCCION RURAL|\bS ?P ?R\b
+sss,5,Sociedad de solidaridad social,alta,FALSE,SOCIEDAD DE SOLIDARIDAD SOCIAL|\bS ?S ?S$
+comunidad,2,Comunidad agraria,media,FALSE,(^COMUNIDAD\b|\bCOMUNIDAD (AGRARIA|INDIGENA)\b|BIENES COMUNALES)(?!.*\b(AC|SA|SA DE CV|SAPI DE CV|SC)$)
+ejido,1,Ejido,media,FALSE,(\bEJIDO\b|COMISARIADO EJIDAL)(?!.*\b(AC|SA|SA DE CV|SAPI DE CV|SC)$)

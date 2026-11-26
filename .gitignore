@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+osse_por_proveedor.csv
+osse_nivel1.csv
+osse_pareos_revision.csv
+base_consolidada.csv
