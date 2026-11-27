@@ -6,7 +6,9 @@ Fundación Novagob México, convocatoria CAIS-C3 del Fondo Nacional AC4ALL de Tr
 
 | Archivo | Qué contiene |
 |---|---|
-| `Matriz_indicadores_AC4ALL_40_indicadores_v4.xlsx` | Matriz de 40 indicadores con fórmula, fuente, valores 2025 y 2026, cobertura y calidad del dato. Su hoja `Leeme` explica cada hoja y la hoja `Fuentes` enlaza las fuentes públicas |
+| `Informe_final_CAIS-C3_v9.docx` | Informe final de Fundación Novagob México para la convocatoria CAIS-C3 |
+| `Reporte_hallazgos_AC4ALL_v6.docx` | Reporte de hallazgos de Fundación Novagob México |
+| `Matriz_indicadores_AC4ALL_40_indicadores_v6.xlsx` | Matriz de 40 indicadores con fórmula, fuente, valores 2025 y 2026, cobertura y calidad del dato. Su hoja `Leeme` explica cada hoja y la hoja `Fuentes` enlaza las fuentes públicas |
 | `Cierre_AC4ALL_NovaGob.xlsx.zip` | Libro de cierre del 18 de octubre de 2026. Va comprimido para que el navegador no lo convierta a otro formato. Su hoja `Leeme` explica cada hoja |
 | `09b_osse.py` | Código del cruce de proveedores con el catálogo de organismos del sector social de la economía (OSSE) |
 | `catalogo_osse_2026-10-16/` | Catálogo OSSE de Fundación Novagob México con el que se hizo el cruce: `base_osse.csv` (34,323 registros), `reglas_razon_social.csv` (22 reglas por razón social), `tipologia_osse.csv` (22 tipos) y su diccionario |
@@ -33,7 +35,8 @@ Escribe tres archivos: `osse_por_proveedor.csv` (clasificación de cada proveedo
 
 - **Acierto del cruce OSSE (C-05).** En el libro, la hoja `OSSE_pareos` tiene la columna `revision` vacía. La revisión se hizo el 17 de noviembre de 2026: de los 103 proveedores, 48 resultaron correctos, 2 incorrectos y 53 sin determinar. El valor está en la matriz de indicadores.
 - **Catálogo OSSE.** La versión del 19 de noviembre de 2026 (69,009 registros) agrega sociedades rurales del Registro Agrario Nacional. Las cifras del informe usan la del 16 de octubre, que es la que va en esta carpeta.
-- **Género, método ampliado (G-02).** Sigue siendo provisional, igual que en el informe.
+- **Sexo inferido, método ampliado (G-02).** Después de revisar los nombres que el diccionario dejaba como indeterminados, G-02 queda en 41.28% en 2025 y 42.80% en 2026, que son los valores de la matriz y del informe. El libro conserva los anteriores a esa revisión (41.25% y 42.75%). Sigue siendo un indicador provisional.
+- **C-12** se retiró de la matriz porque valía 100% por construcción.
 
 ## Lo que no incluye
 
