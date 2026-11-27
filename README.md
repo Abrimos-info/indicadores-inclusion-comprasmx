@@ -6,6 +6,7 @@ Fundación Novagob México, convocatoria CAIS-C3 del Fondo Nacional AC4ALL de Tr
 
 | Archivo | Qué contiene |
 |---|---|
+| `Matriz_indicadores_AC4ALL_40_indicadores_v4.xlsx` | Matriz de 40 indicadores con fórmula, fuente, valores 2025 y 2026, cobertura y calidad del dato. Su hoja `Leeme` explica cada hoja y la hoja `Fuentes` enlaza las fuentes públicas |
 | `Cierre_AC4ALL_NovaGob.xlsx.zip` | Libro de cierre del 18 de octubre de 2026. Va comprimido para que el navegador no lo convierta a otro formato. Su hoja `Leeme` explica cada hoja |
 | `09b_osse.py` | Código del cruce de proveedores con el catálogo de organismos del sector social de la economía (OSSE) |
 | `catalogo_osse_2026-10-16/` | Catálogo OSSE de Fundación Novagob México con el que se hizo el cruce: `base_osse.csv` (34,323 registros), `reglas_razon_social.csv` (22 reglas por razón social), `tipologia_osse.csv` (22 tipos) y su diccionario |
