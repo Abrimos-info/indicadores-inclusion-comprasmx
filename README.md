@@ -49,7 +49,7 @@ Escribe `genero_nivel1.csv` (G-01, método de agosto) y `genero_nivel1_ampliado.
 - **Catálogo OSSE.** La versión del 19 de noviembre de 2026 (69,009 registros) agrega sociedades rurales del Registro Agrario Nacional. Las cifras del informe usan la del 16 de octubre, que es la que va en esta carpeta.
 - **Sexo inferido, método ampliado (G-02).** Después de revisar los nombres que el diccionario dejaba como indeterminados, G-02 queda en 41.28% en 2025 y 42.80% en 2026, que son los valores de la matriz y del informe. El libro conserva los anteriores a esa revisión (41.25% y 42.75%). Sigue siendo un indicador provisional.
 - **C-12** se retiró de la matriz porque valía 100% por construcción.
-- **Versión pública sin sexo por persona (1 de diciembre de 2026).** A pedido de Transparencia Mexicana, el libro y la base ya no traen las columnas `genero_inferido` y `genero_ampliado`. En el libro, G-01 pasó de la tabla de fórmulas de `Resumen` a "Calculados aparte", con enlace a `Genero_agosto`, y la tabla dinámica ya no filtra por género. El resto del libro no cambia. Las versiones anteriores se retiraron también del historial del repositorio.
+- **Versión pública sin sexo por persona (1 de diciembre de 2026).** A pedido de Transparencia Mexicana, el libro y la base ya no traen las columnas `genero_inferido` y `genero_ampliado`. En el libro, G-01 pasó de la tabla de fórmulas de `Resumen` a "Calculados aparte", con enlace a `Genero_agosto`, y la tabla dinámica ya no filtra por género. El resto del libro no cambia. Se reescribió el historial del repositorio para que las versiones anteriores de esos dos archivos no queden en él.
 
 ## Lo que no incluye
 
